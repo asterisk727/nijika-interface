@@ -1,0 +1,19 @@
+# the usual suspects
+node_modules/
+dist/
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# asset files so my github account doesnt get beamed
+*.acb
+*.awb
+*.dds
+
+# just in case
+*.acf
+
+# outputted files
+*.wav
+# TODO: i have no idea what dds decoding outputs to since i havent used it yet
